@@ -1,4 +1,6 @@
 # MCP-сервер для пиксель арта — изображение в пиксель-арт в Claude, Cursor и VS Code
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-comficker-pixel-art-mcp-5883af51/badge.svg)](https://www.tensorblock.co/mcp/servers/github-comficker-pixel-art-mcp-5883af51)
+
 
 [English](README.md) · [简体中文](README.zh.md) · [Español](README.es.md) · [Português](README.pt.md) · **Русский** · [한국어](README.ko.md) · [日本語](README.ja.md)
 
