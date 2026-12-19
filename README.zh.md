@@ -1,4 +1,6 @@
 # 像素画 MCP 服务器 — 在 Claude、Cursor、VS Code 中图片转像素画
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-comficker-pixel-art-mcp-5883af51/badge.svg)](https://www.tensorblock.co/mcp/servers/github-comficker-pixel-art-mcp-5883af51)
+
 
 [English](README.md) · **简体中文** · [Español](README.es.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [한국어](README.ko.md) · [日本語](README.ja.md)
 
